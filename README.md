@@ -2,7 +2,7 @@
 
 Computer Science undergraduate at VIT Vellore, interested in software engineering and applied AI/ML.
 
-I enjoy building practical applications and working through technical problems — from designing full-stack applications to experimenting with machine learning models and evaluating their results.
+I enjoy building practical applications and working through technical problems, from designing full-stack applications to experimenting with machine learning models and evaluating their results.
 
 ## Areas of interest
 
